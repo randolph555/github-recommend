@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__chrome-mcp-stdio__chrome_navigate",
+      "mcp__chrome-mcp-stdio__chrome_get_web_content",
+      "mcp__chrome-mcp-stdio__get_windows_and_tabs"
+    ]
+  }
+}
